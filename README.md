@@ -1,8 +1,8 @@
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="./assets/light.svg">
-    <img src="./assets/dark.svg" width="100%" alt="Jaegun Lee — 2JAE22. ASCII art profile card showing computer vision, generative AI, reinforcement learning, and GitHub projects.">
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/terminal-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/terminal-light.svg">
+    <img src="./assets/terminal-dark.svg" width="100%" alt="Jaegun Lee — 2JAE22. ASCII art profile card showing computer vision, generative AI, reinforcement learning, and GitHub projects.">
   </picture>
 </p>
 
